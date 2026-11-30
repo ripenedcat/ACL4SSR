@@ -61,7 +61,6 @@ DOMAIN-SUFFIX,cname.vercel-dns.com
 DOMAIN-SUFFIX,nytimes.com
 DOMAIN-SUFFIX,rclone.org
 DOMAIN-SUFFIX,whatismyipaddress.com
-DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,googleadservices.com
 DOMAIN-SUFFIX,githubusercontent.com
