@@ -35,11 +35,6 @@ DOMAIN-SUFFIX,ipleak.net
 #OpenMediaVault Repository
 DOMAIN-SUFFIX,openmediavault.org
 
-#Docker
-#DOMAIN-SUFFIX,cloudflare.docker.com
-#DOMAIN-SUFFIX,docker.io
-DOMAIN-SUFFIX,ghcr.io
-
 #虚拟币
 DOMAIN-SUFFIX,f2pool.com
 DOMAIN-SUFFIX,c3pool.com
@@ -61,9 +56,7 @@ DOMAIN-SUFFIX,cname.vercel-dns.com
 DOMAIN-SUFFIX,nytimes.com
 DOMAIN-SUFFIX,rclone.org
 DOMAIN-SUFFIX,whatismyipaddress.com
-DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,googleadservices.com
-DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,gpt.lucaslifes.com
 DOMAIN-SUFFIX,gpt2.lucaslifes.com
 DOMAIN-SUFFIX,hostloc.com
